@@ -1,16 +1,23 @@
-## Hi there 👋
+## Howdy, y'all! ReLiC here. 🤠
 
-<!--
-**relic-se/relic-se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### These are the kinds of things I'm into
 
-Here are some ideas to get you started:
+- Synthesizers & audio effects
+- Microcontroller development
+- Music production and live performance
+- Game design & development
+- Vintage computing & game consoles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Here's where you can find me!
+
+- https://relic.dcdalrymple.com/
+- https://dcdalrymple.itch.io/
+- https://www.youtube.com/channel/UCHkAZWgLw7hMTPTXnYLtnzg
+- https://soundcloud.com/re-li-c
+- https://x.com/coopersnout
+- https://www.instagram.com/relic_se
+
+### Here are some of the *"bigger"* projects...
+
+- https://pico-synth-sandbox.dcdalrymple.com/
+- https://zero-stomp.dcdalrymple.com/
